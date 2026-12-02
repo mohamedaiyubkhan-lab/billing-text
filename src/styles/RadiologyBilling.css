@@ -1,0 +1,48 @@
+.radiology-billing-page {
+    padding: 25px;
+}
+
+.radiology-billing-page .radiology-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.radiology-billing-page .radiology-summary-card {
+    background: #fff;
+    border: 1px solid #e5ebf5;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.radiology-billing-page .radiology-summary-card h3 {
+    font-size: 21px;
+    color: #2563eb;
+    margin-top: 8px;
+}
+
+.radiology-billing-page .scan-type {
+    display: inline-flex;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.radiology-billing-page .billing-form {
+    background: #f8faff;
+    border: 1px solid #e5ebf5;
+}
+
+.radiology-billing-page .billing-table tbody tr:hover {
+    background: #f8faff;
+}
+
+@media(max-width: 768px) {
+    .radiology-billing-page .radiology-summary {
+        grid-template-columns: 1fr;
+    }
+}

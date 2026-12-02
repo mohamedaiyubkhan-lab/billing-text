@@ -1,0 +1,60 @@
+.pharmacy-billing-page {
+    padding: 25px;
+}
+
+.pharmacy-billing-page .pharmacy-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.pharmacy-billing-page .pharmacy-summary-card {
+    background: white;
+    border: 1px solid #e5ebf5;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.pharmacy-billing-page .pharmacy-summary-card h3 {
+    color: #2563eb;
+    font-size: 21px;
+    margin-top: 8px;
+}
+
+.pharmacy-billing-page .medicine-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px;
+    border-bottom: 1px solid #edf1f6;
+}
+
+.pharmacy-billing-page .medicine-item strong {
+    font-size: 13px;
+    color: #263449;
+}
+
+.pharmacy-billing-page .medicine-item span {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.pharmacy-billing-page .pharmacy-total {
+    background: #eff6ff;
+    padding: 18px;
+    border-radius: 9px;
+    text-align: right;
+    color: #1d4ed8;
+}
+
+.pharmacy-billing-page .billing-table tbody tr:hover {
+    background: #f8faff;
+}
+
+@media(max-width: 768px) {
+    .pharmacy-billing-page .pharmacy-summary {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,54 @@
+.laboratory-billing-page {
+    padding: 25px;
+}
+
+.laboratory-billing-page .lab-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.laboratory-billing-page .lab-summary-card {
+    background: #fff;
+    border: 1px solid #e5ebf5;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.laboratory-billing-page .lab-summary-card h3 {
+    color: #2563eb;
+    font-size: 21px;
+    margin-top: 8px;
+}
+
+.laboratory-billing-page .lab-summary-card p {
+    font-size: 12px;
+    color: #8491a5;
+}
+
+.laboratory-billing-page .lab-test-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.laboratory-billing-page .lab-test-item {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #dbeafe;
+    border-radius: 7px;
+    padding: 9px 13px;
+    font-size: 12px;
+}
+
+.laboratory-billing-page .billing-table tbody tr:hover {
+    background: #f8faff;
+}
+
+@media(max-width: 768px) {
+    .laboratory-billing-page .lab-summary {
+        grid-template-columns: 1fr;
+    }
+}

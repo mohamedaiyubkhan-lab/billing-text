@@ -1,0 +1,73 @@
+.not-found-container {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.not-found-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 45px 30px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.not-found-icon {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.not-found-card h1 {
+    font-size: 76px;
+    color: #2563eb;
+    margin: 0;
+}
+
+.not-found-card h2 {
+    font-size: 25px;
+    color: #1e293b;
+    margin: 10px 0;
+}
+
+.not-found-card p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.not-found-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.not-found-actions button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.back-button {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.home-button {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.not-found-actions button:hover {
+    opacity: 0.88;
+}

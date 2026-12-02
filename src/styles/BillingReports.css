@@ -1,0 +1,78 @@
+.billing-reports-page {
+    padding: 25px;
+}
+
+.billing-reports-page .report-filter {
+    max-width: 300px;
+    margin-bottom: 22px;
+}
+
+.billing-reports-page .report-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.billing-reports-page .report-card {
+    background: white;
+    border: 1px solid #e5ebf5;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.billing-reports-page .report-card h2 {
+    color: #2563eb;
+    font-size: 21px;
+    margin-top: 8px;
+}
+
+.billing-reports-page .report-section {
+    background: white;
+    border: 1px solid #e5ebf5;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 22px;
+}
+
+.billing-reports-page .report-section h3 {
+    font-size: 16px;
+    color: #263449;
+    margin-bottom: 20px;
+}
+
+.billing-reports-page .revenue-row {
+    margin-bottom: 20px;
+}
+
+.billing-reports-page .revenue-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 9px;
+    font-size: 12px;
+}
+
+.billing-reports-page .revenue-track {
+    height: 10px;
+    background: #edf1f7;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.billing-reports-page .revenue-fill {
+    height: 100%;
+    background: #2563eb;
+    border-radius: 10px;
+}
+
+@media(max-width: 1000px) {
+    .billing-reports-page .report-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .billing-reports-page .report-summary {
+        grid-template-columns: 1fr;
+    }
+}
